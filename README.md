@@ -4,8 +4,6 @@
 
 把 **课件（PDF/PPTX）+ 讲稿** 变成 **用指定声音配音、带字幕的录课视频**。整套流程在自己的显卡上跑，不调用任何云端 API。
 
-*Turn slides + a written script into a narrated, subtitled lecture video with a cloned voice — fully local, self-hosted web app for Chinese course production.*
-
 ![制作页面](docs/screenshot-make.png)
 
 ## 能做什么
