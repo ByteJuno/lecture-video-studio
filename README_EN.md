@@ -185,7 +185,7 @@ Unit tests cover rule matching, API validation, job persistence and retries, eng
 
 ## Acknowledgements & Licenses
 
-This codebase is licensed under the [MIT License](LICENSE). Third-party models and tools have their own licenses — please review before use:
+This codebase is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party models and tools have their own licenses — please review before use:
 
 - [CosyVoice](https://github.com/FunAudioLLM/CosyVoice) / Fun-CosyVoice3-0.5B: Apache-2.0 code; see model card for weights
 - [VoxCPM2](https://github.com/OpenBMB/VoxCPM): Apache-2.0

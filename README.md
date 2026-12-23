@@ -176,7 +176,7 @@ install.sh run.sh .env.example
 
 ## 致谢与协议
 
-本项目代码以 [MIT](LICENSE) 协议开源。用到的模型和库各有协议，使用前请查看：
+本项目代码采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 协议发布。用到的模型和库各有协议，使用前请查看：
 
 - [CosyVoice](https://github.com/FunAudioLLM/CosyVoice) / Fun-CosyVoice3-0.5B：代码 Apache-2.0，模型权重以模型主页为准
 - [VoxCPM2](https://github.com/OpenBMB/VoxCPM)：Apache-2.0
